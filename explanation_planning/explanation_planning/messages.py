@@ -19,7 +19,7 @@ from .semantic_map import SemanticMapInfo
 CURRENT_PATH, LEFT_PATH = (0.043, 0.941, 1.0, 0.5), (0.85, 0.85, 0.85, 0.8)
 WHITE, RED = (1.0, 1.0, 1.0, 1.0), (1.0, 0.0, 0.0, 1.0)
 #: heights above the floor, so that the layers do not hide each other, in metres
-SEMANTIC_MAP_Z, LAYER_Z = 0.005, 0.01
+SEMANTIC_MAP_Z, LAYER_Z = 0.02, 0.06
 #: letters per line of the textual explanation in RViz
 TEXT_WIDTH = 32
 #: direction of an arrow, by the side to which an object can be moved
