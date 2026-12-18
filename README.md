@@ -69,7 +69,7 @@ The answers of the participants are not in this repository, since they are perso
 
 ## Related
 
-[explainable_navigation](https://github.com/ah96/explainable_navigation) holds my explanation methods for ROS 2. [explanation-planning-rss2024](https://github.com/ah96/explanation-planning-rss2024) continues this work with probabilistic planning.
+[explainable-navigation](https://github.com/ah96/explainable-navigation) holds my explanation methods for ROS 2. [explanation-planning-rss2024](https://github.com/ah96/explanation-planning-rss2024) continues this work with probabilistic planning.
 
 ## License
 
